@@ -1,4 +1,14 @@
 {
+  "5614": {
+    "title": "NATIVEPACKETS CANNOT START: THIS SERVER RUNTIME IS NOT SUPPORTED",
+    "updated_at": "2026-12-04T03:41:29Z",
+    "comments": 0,
+    "labels": [
+      "env: BETA",
+      "type: bug"
+    ],
+    "author": "al1sonsz"
+  },
   "5613": {
     "title": "Weird crash client (with shaders again)",
     "updated_at": "2026-12-01T08:04:09Z",
