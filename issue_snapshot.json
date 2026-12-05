@@ -1,10 +1,21 @@
 {
-  "5614": {
-    "title": "NATIVEPACKETS CANNOT START: THIS SERVER RUNTIME IS NOT SUPPORTED",
-    "updated_at": "2026-12-04T03:41:29Z",
+  "5615": {
+    "title": "Silent / non-disruptive `/iazip --apply-to self` and `--apply-to none` (don't affect other online players)",
+    "updated_at": "2026-12-05T17:02:23Z",
     "comments": 0,
     "labels": [
+      "type: feature request"
+    ],
+    "author": "Bamboulete"
+  },
+  "5614": {
+    "title": "NATIVEPACKETS CANNOT START: THIS SERVER RUNTIME IS NOT SUPPORTED",
+    "updated_at": "2026-12-05T00:05:56Z",
+    "comments": 1,
+    "labels": [
       "env: BETA",
+      "env: unofficial spigot fork",
+      "impact: breaks gameplay (critical)",
       "type: bug"
     ],
     "author": "al1sonsz"
