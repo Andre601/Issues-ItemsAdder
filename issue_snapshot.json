@@ -1,10 +1,11 @@
 {
   "5616": {
     "title": "IOException: Invalid CData header size! '37519'",
-    "updated_at": "2026-12-07T09:34:31Z",
+    "updated_at": "2026-12-08T01:31:18Z",
     "comments": 0,
     "labels": [
       "env: BETA",
+      "env: paper",
       "type: bug"
     ],
     "author": "iambibi"
