@@ -1,4 +1,14 @@
 {
+  "5617": {
+    "title": "recipes.cooking.enabled blocks other plugins' furnace recipes whose input is an ItemsAdder item",
+    "updated_at": "2026-12-15T12:42:46Z",
+    "comments": 0,
+    "labels": [
+      "env: BETA",
+      "type: bug"
+    ],
+    "author": "Exanthiax"
+  },
   "5616": {
     "title": "IOException: Invalid CData header size! '37519'",
     "updated_at": "2026-12-08T01:31:18Z",
