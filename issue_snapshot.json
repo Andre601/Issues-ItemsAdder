@@ -1,4 +1,21 @@
 {
+  "5619": {
+    "title": "[API] CustomStack.reduceUsages doesnt work",
+    "updated_at": "2026-12-20T10:45:09Z",
+    "comments": 0,
+    "labels": [
+      "env: BETA",
+      "type: bug"
+    ],
+    "author": "iambibi"
+  },
+  "5618": {
+    "title": "[BETA] Redesigned /ia menu falls back to the legacy menu when bungeecord: true",
+    "updated_at": "2026-12-20T00:28:32Z",
+    "comments": 0,
+    "labels": [],
+    "author": "WolverStones"
+  },
   "5617": {
     "title": "recipes.cooking.enabled blocks other plugins' furnace recipes whose input is an ItemsAdder item",
     "updated_at": "2026-12-15T12:42:46Z",
