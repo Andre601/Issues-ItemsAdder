@@ -1,17 +1,18 @@
 {
   "5621": {
     "title": "Custom shield model is displaced in GUI and hand when using `graphics.models`, but works with `resource.model_path`",
-    "updated_at": "2026-12-23T08:51:47Z",
-    "comments": 0,
+    "updated_at": "2026-12-24T11:06:25Z",
+    "comments": 3,
     "labels": [
+      "env: paper",
       "type: bug"
     ],
     "author": "kigkosa"
   },
   "5620": {
     "title": "New issues follow up",
-    "updated_at": "2026-12-22T18:57:10Z",
-    "comments": 0,
+    "updated_at": "2026-12-24T13:48:49Z",
+    "comments": 1,
     "labels": [
       "env: BETA",
       "env: paper",
@@ -85,7 +86,7 @@
   },
   "5613": {
     "title": "Weird crash client (with shaders again)",
-    "updated_at": "2026-12-22T12:48:31Z",
+    "updated_at": "2026-12-24T13:14:04Z",
     "comments": 3,
     "labels": [
       "env: BETA",
@@ -566,7 +567,7 @@
   },
   "5556": {
     "title": "Bungeecord/Waterfall - better resourcepack compatibility",
-    "updated_at": "2026-10-02T09:46:52Z",
+    "updated_at": "2026-12-24T13:14:55Z",
     "comments": 0,
     "labels": [],
     "author": "LoneDev6"
