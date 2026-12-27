@@ -2912,7 +2912,7 @@
       "env: purpur",
       "type: bug"
     ],
-    "author": "tetanik-x"
+    "author": "tetanik-slop"
   },
   "3821": {
     "title": "Switching from \"item_frame\" to \"item_display\" breaks furniture's Y position",
@@ -3952,8 +3952,8 @@
   },
   "206": {
     "title": "[Suggestion] Add GeyserMc Resoucepacks Support",
-    "updated_at": "2024-11-28T13:32:40Z",
-    "comments": 27,
+    "updated_at": "2026-12-26T19:17:40Z",
+    "comments": 28,
     "labels": [
       "compat: plugin",
       "type: feature request",
