@@ -167,13 +167,6 @@
     ],
     "author": "Savranchuk"
   },
-  "5603": {
-    "title": "Resource pack not sent on join after /iazip repairs vanilla assets (NullPointerException: \"hash\" is null)",
-    "updated_at": "2026-11-20T20:46:58Z",
-    "comments": 1,
-    "labels": [],
-    "author": "atomfitz"
-  },
   "5602": {
     "title": "CustomBlock not textured in geneation",
     "updated_at": "2026-11-22T09:33:19Z",
