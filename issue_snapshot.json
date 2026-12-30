@@ -1,8 +1,8 @@
 {
   "5621": {
     "title": "Custom shield model is displaced in GUI and hand when using `graphics.models`, but works with `resource.model_path`",
-    "updated_at": "2026-12-24T11:06:25Z",
-    "comments": 3,
+    "updated_at": "2026-12-30T13:06:32Z",
+    "comments": 4,
     "labels": [
       "env: paper",
       "type: bug"
