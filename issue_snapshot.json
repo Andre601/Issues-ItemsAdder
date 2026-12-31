@@ -1,4 +1,11 @@
 {
+  "5622": {
+    "title": "[5.0.0-beta-9] Update check has no timeout: if api.polymart.org stalls, shutdown hangs for 5 seconds and Paper logs \"not properly shutting down its async tasks\"",
+    "updated_at": "2026-12-31T03:23:17Z",
+    "comments": 0,
+    "labels": [],
+    "author": "atomfitz"
+  },
   "5621": {
     "title": "Custom shield model is displaced in GUI and hand when using `graphics.models`, but works with `resource.model_path`",
     "updated_at": "2026-12-30T13:06:32Z",
